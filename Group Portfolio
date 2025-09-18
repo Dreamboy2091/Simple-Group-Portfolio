@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Favorite Courses</title>
+</head>
+<body>
+<header>
+    <nav id="Semantic">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT ME</a>
+            <a href="friend.html">MY FRIEND</a>
+            <a href="courses.html">COURSES</a>
+            <a href="contact.html">CONTACT US</a>
+    </nav>
+    
+  </header>
+  <main>
+  <h1>Five Favorite Courses in the Department</h1>
+
+  <table>
+    <tr>
+      <th>S/N</th>
+      <th>Course Code</th>
+      <th>Course Title</th>
+      <th>Reason for liking It</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>IFT 203</td>
+      <td>Introduction to web technologies</td>
+      <td>It teaches the structure of the web.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>COS 101</td>
+      <td>Problem Solving</td>
+      <td>Helps me learn problem-solving and coding skills.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>CSC 203</td>
+      <td>Data Structures</td>
+      <td>It teaches how data is organized for efficiency.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>SEN 201</td>
+      <td>Introduction to software enginnering</td>
+      <td>It teaches the core principles that guide all software development.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>CYB 201</td>
+      <td>Fundamental of Cyber Security</td>
+      <td>It shows how to protect systems from threats.</td>
+    </tr>
+  </table>
+ </main> 
+  <footer>
+    <hr>
+    <p>Created by AL-AMIN IBRAHIM BASHIR — HTML School Project © 2025</p>
+  </footer>
+<link rel="stylesheet" href="course.css">
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FavCourses</title>
+</head>
+<body>
+    <header>
+         <h1>Five Favorite Courses in the Department</h1>
+    </header>
+
+         <nav class="navbar">
+            <ul>
+                <a href="homepage.html"><li>Home</li></a>
+                <a href="Aboutus.html"><li>About Us</li> </a>
+                <a href="OurFriend.html"><li> Our Friend </li></a>
+                <a href="FavCourses.html"><li>Favourite Courses </li></a>
+                <a href="ContactUs.html"><li>Contact Us </li> </a>
+
+            </ul>
+        </nav>
+        
+  </header>
+  <main>
+ 
+  <table>
+    <tr>
+      <th>S/N</th>
+      <th>Course Code</th>
+      <th>Course Title</th>
+      <th>Reason for liking It</th>
+    </tr>
+    <tr>
+      <td>1</td>
+      <td>IFT 203</td>
+      <td>Introduction to web technologies</td>
+      <td>It teaches the structure of the web.</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>COS 101</td>
+      <td>Problem Solving</td>
+      <td>Helps me learn problem-solving and coding skills.</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>CSC 203</td>
+      <td>Data Structures</td>
+      <td>It teaches how data is organized for efficiency.</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>SEN 201</td>
+      <td>Introduction to software enginnering</td>
+      <td>It teaches the core principles that guide all software development.</td>
+    </tr>
+    <tr>
+      <td>5</td>
+      <td>CYB 201</td>
+      <td>Fundamental of Cyber Security</td>
+      <td>It shows how to protect systems from threats.</td>
+    </tr>
+  </table>
+ </main> 
+
+  <footer>
+    <hr>
+    <p>Created by AL-AMIN IBRAHIM BASHIR — HTML School Project © 2025</p>
+  </footer>
+<link rel="stylesheet" href="course.css">
+</body>
+</html>
+
+ body {
+            background: linear-gradient(to bottom, #f5f7fa, #e4e8f0);
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            color: #2d3748;
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, rgb(20, 92, 121) 0%, rgb(15, 65, 85) 100%);
+            padding: 15px 5px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            color: white;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.2rem;
+            letter-spacing: 1px;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+
+        header p {
+            margin: 5px 0 0;
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        .navbar ul {
+            list-style-type: none;
+            background: linear-gradient(to right, #718096, #4a5568);
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 16px 22px;
+            font-size: 16px;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: block;
+            position: relative;
+        }
+
+        .navbar a:hover {
+            background-color: rgba(20, 92, 121, 0.9);
+            transform: translateY(-2px);
+        }
+
+        .navbar a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            width: 0;
+            height: 3px;
+            background: white;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+
+        .navbar a:hover::after {
+            width: 70%;
+        }
+
+        .intro {
+            font-weight: bold;
+            color: #2d3748;
+            line-height: 1.7;
+            text-align: center;
+            max-width: 1000px;
+            margin: 50px auto;
+            padding: 35px;
+            background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            font-size: 22px;
+            border-left: 5px solid rgb(20, 92, 121);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .intro::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, rgb(20, 92, 121), rgb(15, 65, 85));
+        }
+
+        .Image {
+            text-align: center;
+            border: 2px solid #e2e8f0;
+            margin: 25px;
+            border-radius: 14px;
+            background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.09);
+            display: inline-block;
+            margin-left: 5%;
+            width: 90%;
+            max-width: 300px;
+            transition: all 0.4s ease;
+            vertical-align: top;
+            overflow: hidden;
+        }
+
+        .Image:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+        }
+
+        .Image img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: all 0.4s ease;
+        }
+
+        .Image:hover img {
+            transform: scale(1.05);
+        }
+
+        .name {
+            font-size: 20px;
+            margin: 15px 0;
+            font-weight: bold;
+            padding: 0 15px;
+            color: rgb(20, 92, 121);
+            transition: all 0.3s ease;
+        }
+
+        .Image:hover .name {
+            color: rgb(15, 65, 85);
+        }
+
+        .hero {
+            text-align: center;
+            font-size: 28px;
+            font-style: italic;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            height: 60vh;
+            padding: 10rem 2rem;
+            background: linear-gradient(rgba(230, 235, 240, 0.9), rgba(230, 235, 240, 0.9)), url('https://images.unsplash.com/photo-1498050108023-c5249f4df085?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80') center/cover;
+            color: rgb(20, 92, 121);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 1.2rem;
+        }
+
+        .hero p {
+            font-size: 1.5rem;
+            max-width: 700px;
+            margin: 0 auto;
+            font-weight: 500;
+        }
+
+        .members {
+            font-size: 24px;
+            font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+            padding: 3rem 2rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+
+        .members ol {
+            padding-left: 20px;
+        }
+
+        .members li {
+            padding: 15px 20px;
+            margin: 12px 0;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+            border-left: 4px solid transparent;
+        }
+
+        .members ol li:hover {
+            background: linear-gradient(to right, rgb(20, 92, 121), rgb(15, 65, 85));
+            color: white;
+            transform: translateX(8px);
+            border-left-color: white;
+            box-shadow: 0 4px 12px rgba(20, 92, 121, 0.2);
+        }
+
+        .members p {
+            font-weight: bold;
+            color: rgb(20, 92, 121);
+            font-size: 28px;
+            border-bottom: 3px solid rgb(20, 92, 121);
+            padding-bottom: 12px;
+            display: inline-block;
+            text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+        }
+
+        footer {
+            background: linear-gradient(135deg, rgb(20, 92, 121) 0%, rgb(15, 65, 85) 100%);
+            font-size: 18px;
+            padding: 2.5rem 1rem;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            text-align: center;
+            color: white;
+            margin-top: 60px;
+            box-shadow: 0 -4px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .about {
+            padding: 35px;
+            margin: 40px auto;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+            border-radius: 14px;
+            background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+            font-size: 18px;
+            max-width: 800px;
+            width: 90%;
+            margin-left: auto;
+            margin-right: auto;
+            border-right: 5px solid rgb(20, 92, 121);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .about::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to left, rgb(20, 92, 121), rgb(15, 65, 85));
+        }
+
+        .about p {
+            font-size: 22px;
+            line-height: 1.7;
+        }
+
+        .about h2 {
+            text-decoration: underline;
+            text-underline-offset: 6px;
+            color: rgb(20, 92, 121);
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .friend {
+            display: flex;
+            justify-content: center;
+            margin: 40px 0;
+        }
+
+        .friend img {
+            height: 380px;
+            width: auto;
+            max-width: 90%;
+            border-radius: 14px;
+            padding: 12px;
+            background: white;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+            border: 1px solid #e2e8f0;
+            transition: all 0.4s ease;
+        }
+
+        .friend img:hover {
+            transform: scale(1.02);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+        }
+
+        .abt {
+            padding: 30px;
+            font-family: Georgia, 'Times New Roman', Times, serif;
+            max-width: 800px;
+            width: 90%;
+            border-radius: 12px;
+            box-shadow: 0 10px 22px rgba(0, 0, 0, 0.08);
+            background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+            margin: 40px auto;
+            border-left: 5px solid rgb(20, 92, 121);
+            position: relative;
+        }
+
+        .abt::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, rgb(20, 92, 121), rgb(15, 65, 85));
+        }
+
+        .abt h3 {
+            font-size: 28px;
+            text-decoration: underline;
+            text-underline-offset: 6px;
+            color: rgb(20, 92, 121);
+            margin-bottom: 20px;
+        }
+
+        .abt p {
+            font-size: 19px;
+            padding: 8px 12px;
+            line-height: 1.8;
+        }
+
+        .food {
+            font-size: 18px;
+            line-height: 1.7;
+            margin: 40px auto;
+            max-width: 800px;
+            width: 90%;
+        }
+
+        .food p {
+            font-weight: bold;
+            color: rgb(20, 92, 121);
+            text-decoration: underline;
+            text-underline-offset: 6px;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+
+        .food ol {
+            padding-left: 20px;
+        }
+
+        .food li {
+            padding: 14px 20px;
+            margin: 10px 0;
+            border-radius: 8px;
+            transition: all 0.3s ease;
+            background: #f8f9fa;
+            border-left: 4px solid transparent;
+        }
+
+        .food ol li:hover {
+            background: linear-gradient(to right, rgb(20, 92, 121), rgb(15, 65, 85));
+            color: white;
+            transform: translateX(8px);
+            border-left-color: white;
+            box-shadow: 0 4px 12px rgba(20, 92, 121, 0.2);
+        }
+
+        .int {
+            font-size: 34px;
+            text-align: center;
+            font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+            font-weight: bolder;
+            color: rgb(20, 92, 121);
+            text-decoration: underline;
+            text-underline-offset: 8px;
+            margin: 50px 0 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #cbd5e0;
+            max-width: 500px;
+            margin-left: auto;
+            margin-right: auto;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+        }
+
+        table {
+            width: 90%;
+            border-collapse: separate;
+            border-spacing: 0;
+            margin: 40px auto;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            font-size: 17px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+            border-radius: 12px;
+            overflow: hidden;
+        }
+
+        th, td {
+            border: 1px solid #e2e8f0;
+            padding: 18px;
+            text-align: center;
+        }
+
+        th {
+            background: linear-gradient(to right, rgb(20, 92, 121), rgb(15, 65, 85));
+            color: white;
+            font-weight: 600;
+            font-size: 19px;
+        }
+
+        tr {
+            background-color: #f8f9fa;
+            transition: all 0.3s ease;
+        }
+
+        tr:hover {
+            background-color: #edf2f7;
+            transform: scale(1.01);
+        }
+
+        .frm {
+            margin: 50px auto;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            border: 2px solid rgb(20, 92, 121);
+            width: 90%;
+            max-width: 600px;
+            border-radius: 14px;
+            padding: 30px;
+            background: linear-gradient(to bottom, #ffffff, #f8f9fa);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .frm::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: linear-gradient(to right, rgb(20, 92, 121), rgb(15, 65, 85));
+        }
+
+        .frm legend {
+            font-size: 26px;
+            font-weight: bold;
+            color: rgb(20, 92, 121);
+            padding: 0 20px;
+            margin-bottom: 25px;
+            text-align: center;
+        }
+
+        .frm label {
+            font-size: 19px;
+            font-weight: bold;
+            display: block;
+            margin: 18px 0 8px;
+            color: #2d3748;
+        }
+
+        .frm input {
+            width: 100%;
+            height: 45px;
+            border-radius: 8px;
+            border: 1px solid #cbd5e0;
+            padding: 0 18px;
+            font-size: 17px;
+            transition: all 0.3s ease;
+        }
+
+        .frm input:focus {
+            border-color: rgb(20, 92, 121);
+            box-shadow: 0 0 0 3px rgba(20, 92, 121, 0.2);
+            outline: none;
+        }
+
+        .frm textarea {
+            height: 160px;
+            width: 100%;
+            border-radius: 8px;
+            border: 1px solid #cbd5e0;
+            padding: 15px;
+            font-size: 17px;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            resize: vertical;
+            transition: all 0.3s ease;
+        }
+
+        .frm textarea:focus {
+            border-color: rgb(20, 92, 121);
+            box-shadow: 0 0 0 3px rgba(20, 92, 121, 0.2);
+            outline: none;
+        }
+
+        .frm button {
+            margin: 30px auto 15px;
+            height: 50px;
+            width: 160px;
+            border-radius: 8px;
+            background: linear-gradient(to right, rgb(20, 92, 121), rgb(15, 65, 85));
+            color: white;
+            font-size: 19px;
+            font-weight: bold;
+            border: none;
+            cursor: pointer;
+            display: block;
+            transition: all 0.3s ease;
+        }
+
+        .frm button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+        }
+
+        @media (max-width: 768px) {
+            .navbar ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .hero {
+                padding: 6rem 1rem;
+                height: auto;
+            }
+            
+            .hero h2 {
+                font-size: 2.2rem;
+            }
+            
+            .hero p {
+                font-size: 1.2rem;
+            }
+            
+            .Image {
+                margin-left: auto;
+                margin-right: auto;
+                width: 85%;
+            }
+            
+            .friend img {
+                height: 300px;
+            }
+            
+            table {
+                font-size: 15px;
+            }
+            
+            th, td {
+                padding: 12px;
+            }
+            
+            .intro, .about, .abt {
+                padding: 25px;
+            }
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .intro, .about, .abt, .members, .food, .frm {
+            animation: fadeIn 0.8s ease-out;
+        }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Group A Portfolio </title>
+</head>
+<body>
+    <header>
+        <h1> Group A Portfolio </h1>
+    </header>
+
+         <nav class="navbar">
+            <ul>
+                <a href="homepage.html"><li>Home</li></a>
+                <a href="Aboutus.html"><li>About Us</li> </a>
+                <a href="OurFriend.html"><li> Our Friend </li></a>
+                <a href="FavCourses.html"><li>Favourite Courses </li></a>
+                <a href="ContactUs.html"><li>Contact Us </li> </a>
+
+            </ul>
+        </nav>
+    <div class="hero">
+        <h2>Welcome to our Group Portfolio</h2>
+        <p>This website is part of our IFT 203 project. Explore to learn more about us, our friend, our favorite courses, and how to contact us.</p>
+    </div>
+        
+    <main>
+            <div class="intro">
+            <p>
+                This is a Website created for the IFT203 assesment. We are computing
+                students. the Website Contains 5 Pages which are the ones seen above and the 
+                pages which are the ones seen above and the you are currently in i.e homepage.
+                Some of the Rules of the Assesment are;
+               <br>... We are to style the pages with CSS Internal or External (recommended, and gives more point)
+               <br>...  The site should have the same navigation menu from the homepage
+               <br>... All sites must link to each other correctly
+               <br>... etc.
+            <aside>
+                <details>
+                <summary>The Hardes thing about this assignment is</summary>
+                <p>... NAMING THE GROUP</p>
+                </details>
+            </aside>
+            </div>
+             <div class="members">
+                <p>Below is the list of the 
+                    <em>Group Members</em>
+                    <ol>
+                        <li> Ibrahim Usman Maiwake </li><br>
+                        <li>Usman Abdullahi </li><br>
+                        <li>Lamin Bulama </li><br>
+                        <li>Umar A. Ali</li><br>
+                        <li>Alamin Ibrahim Bashir </li><br>
+                        <li>Abdulmalik Aminu</li><br>
+                        <li>James Meshavk</li><br>
+                        <li>Ahmad Muhammad Sani </li><br>
+                        
+                    </ol>
+                </p>
+
+           
+                <p>Below is the Photos of the Group Members </p>
+                
+            <hr>
+            <div class="Image">
+                <img src="Images/Usman.jpg" alt="First Image">
+                <p class="name"> Usman Abdullahi</p>
+            </div>
+            <div class="Image">
+                <img src="Images/Ibrahim.jpeg" alt="Second Image">
+                <p class="name">Ibrahim</p>
+            </div>
+
+            <div class="Image">
+                <img src="Images/unknown.jpeg" alt="Third Image">
+                <p class="name"> Abdulmalik Aminu</p>
+            </div>
+            <div class="Image">
+                <img src="Images/Abubakar.jpg" alt="Fourth Image">
+                <p class="name"> Abubakar</p>
+            </div>
+            <div class="Image">
+                <img src="Images/Ibrahim.jpeg" alt="Fifth Image">
+                <p class="name">Lamin</p>
+            </div>
+            
+            
+           
+    </main>
+
+    <footer>
+        &lt;&lt;&lt;&puncsp;@GROUP A STUDENTS &copy;2025&nbsp; &gt;&gt;
+        <p>
+            <a href="homepage.html">Go to Top of the Page </a>
+        </p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Friend </title>
+</head>
+<body>
+    <header>
+        <h1> Our Friend</h1>
+    </header>
+
+         <nav class="navbar">
+            <ul>
+                <a href="homepage.html"><li>Home</li></a>
+                <a href="Aboutus.html"><li>About Us</li> </a>
+                <a href="OurFriend.html"><li> Our Friend </li></a>
+                <a href="FavCourses.html"><li>Favourite Courses </li></a>
+                <a href="ContactUs.html"><li>Contact Us </li> </a>
+
+            </ul>
+        </nav>
+       <section class="int">
+        <h1>SHORT BIOGRAPHY OF MY FRIEND MUHSIN</h1>
+       </section> 
+    <div class="friend">
+        
+        <img src="Images/friend.jpeg" alt="muhsin's picture1"><br>
+        <img src="Images/friend2.jpeg" alt="muhsin's picture2"><br>
+    </div>
+    <div class="abt">
+    <h3>About Muhsin </h3>
+    <p>
+        Muhsin was born 17 august 2006 at rigiyar zaki,gwale LGA, kano state, he did his nursery and primary in ummul'qura
+        in rijiyar zaki. He finshed his primary school 2017, and moreover went to brilliant academy to further his secondary
+        studies, he spend 2year's in brilliant and then went to al'azhar schools kano to continue his secondary school studies,
+        He started from JSS3 in al'azhar and ended his secondary school journey their. Muhsin graduated from al'azhar schools kano
+        2023 and finally got admitted to Bayero University Kano.
+            
+            Muhsin is a caring person, alway's focus on his studies, and always willing to learn to learn new things. He has always been
+            an example to all his friends but has anattitude of hanging around with flowers which must of his friend don't do. Muhsin is a
+            cherishing, silent and introvert person in the community he grew up, but in school the story changes because likes flowers alot
+            and spend must of his time with them    
+        </p>
+    </div>
+        <div class="food">
+            <p>Categories of food muhsin likes are:</p>
+        <ol>
+            <li>carbohydrate: Tuwon dawa and kuka soup</li>
+            <li> protein: Beans pourages and fish </li>
+            <li>fats:Groundnut</li>
+            <li>vitamin: Banana</li>
+            <li>softdrink:Maize palp.</li>
+        </ol>
+        </div>
+        
+            <div class="food">
+                <p>His favourite colour is red and his hobbies are: </p>
+                <ol>
+                    <li>Reading</li>
+                    <li>Watching korean love movies</li>
+                    <li>Csoding</li>
+                </ol>
+            </div>
+            
+        <footer> &copy;2025, Lamin Bulama </footer>
+        
+    </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us </title>
+</head>
+<body>
+    <header>
+        <h1> About Us </h1>
+    </header>
+
+         <nav class="navbar">
+            <ul>
+                <a href="homepage.html"><li>Home</li></a>
+                <a href="Aboutus.html"><li>About Us</li> </a>
+                <a href="OurFriend.html"><li> Our Friend </li></a>
+                <a href="FavCourses.html"><li>Favourite Courses </li></a>
+                <a href="ContactUs.html"><li>Contact Us </li> </a>
+
+            </ul>
+        </nav>
+        <div class="about">
+            <h2>About Us </h2>
+            <p> Welcome to our IFT 203 project website! We are a group of friends 
+                and classmates passionate about learning and collaborating. Here, 
+                you can explore more about each of us, discover our favorite courses, 
+                and find ways to get in touch. We hope you enjoy learning about our journey and interests!</p>
+        </div>
+        
+    
+</body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="index.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+</head>
+<body>
+    <header>
+        <h1>Contact Us </h1>
+    </header>
+
+         <nav class="navbar">
+            <ul>
+                <a href="homepage.html"><li>Home</li></a>
+                <a href="Aboutus.html"><li>About Us</li> </a>
+                <a href="OurFriend.html"><li> Our Friend </li></a>
+                <a href="FavCourses.html"><li>Favourite Courses </li></a>
+                <a href="ContactUs.html"><li>Contact Us </li> </a>
+
+            </ul>
+        </nav>
+    <div class="frm">
+    <form action="">
+        <fieldset>
+            <legend> Contact the Group </legend>
+            <label for="Name ">Name</label><br><br><br>
+            <input type="text" name="Name" id="Name" placeholder="Usman"><br><br><br>
+            <label for="Email">Email</label><br><br>
+            <input type="email" name="Email" id="Email" placeholder="fake@gmail.com"><br><br><br>
+            <label for="radio"> Student </label>
+            <input type="radio" name="Student" id="Student"><br>
+            <label for="radio"> Lecturer </label>
+            <input type="radio" name="Lecturer" id="Lecturer"><br><br>
+            <label for="Write a Message">Write a Message</label><br><br><br>
+            <textarea name="Write a Message" id="Write a Message" placeholder="Write a Message"></textarea><br><br>
+            <button>Submit</button>
+        </fieldset>
+    </form>
+    </div>
+  <footer>
+        &lt;&lt;&lt;&puncsp;@GROUP A STUDENTS &copy;2025&nbsp; &gt;&gt;
+    </footer>
+</body>
+</html>
